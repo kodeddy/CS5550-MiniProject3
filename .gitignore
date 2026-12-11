@@ -12,3 +12,6 @@ env/
 # System
 .DS_Store
 Thumbs.db
+
+# YOLO model weights
+*.pt
